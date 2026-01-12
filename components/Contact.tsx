@@ -25,7 +25,7 @@ export default function Contact() {
             Get In <span className="gradient-text">Touch</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto text-base sm:text-lg">
-            Let's collaborate on building the next great product together
+            Lets collaborate on building the next great product together
           </p>
         </motion.div>
 
@@ -104,7 +104,7 @@ export default function Contact() {
             </div>
             <div className="mt-8 p-6 rounded-lg bg-gradient-to-r from-web3-green/20 to-web3-green-dark/20 border border-web3-green/30">
               <p className="text-gray-300 text-sm sm:text-base">
-                Currently available for new opportunities and exciting projects. Let's build something amazing together!
+                Currently available for new opportunities and exciting projects. Lets build something amazing together!
               </p>
             </div>
           </motion.div>

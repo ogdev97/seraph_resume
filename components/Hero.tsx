@@ -59,29 +59,38 @@ export default function Hero() {
 
       {/* Floating Particles */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        {[...Array(20)].map((_, i) => (
-          <motion.div
-            key={i}
-            className="absolute w-1 h-1 bg-web3-green rounded-full"
-            initial={{
-              x: Math.random() * window.innerWidth,
-              y: Math.random() * window.innerHeight,
-              opacity: Math.random() * 0.5 + 0.2,
-            }}
-            animate={{
-              y: [null, Math.random() * -100 - 50],
-              opacity: [0.2, 0.8, 0.2],
-            }}
-            transition={{
-              duration: Math.random() * 3 + 2,
-              repeat: Infinity,
-              delay: Math.random() * 2,
-            }}
-            style={{
-              left: `${Math.random() * 100}%`,
-            }}
-          />
-        ))}
+        {[...Array(20)].map((_, i) => {
+          const randomLeft = Math.random() * 100
+          const randomTop = Math.random() * 100
+          const randomDelay = Math.random() * 2
+          const randomDuration = Math.random() * 3 + 2
+          const randomOpacity = Math.random() * 0.5 + 0.2
+          const randomY = Math.random() * -100 - 50
+          
+          return (
+            <motion.div
+              key={i}
+              className="absolute w-1 h-1 bg-web3-green rounded-full"
+              initial={{
+                opacity: randomOpacity,
+              }}
+              animate={{
+                y: [0, randomY, 0],
+                opacity: [randomOpacity, 0.8, randomOpacity],
+              }}
+              transition={{
+                duration: randomDuration,
+                repeat: Infinity,
+                delay: randomDelay,
+                ease: "easeInOut",
+              }}
+              style={{
+                left: `${randomLeft}%`,
+                top: `${randomTop}%`,
+              }}
+            />
+          )
+        })}
       </div>
 
       <div className="container mx-auto relative z-10">
